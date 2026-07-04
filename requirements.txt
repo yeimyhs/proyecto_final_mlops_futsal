@@ -1,0 +1,9 @@
+ultralytics
+roboflow
+pandas
+tabulate
+matplotlib
+opencv-python-headless
+fastapi
+uvicorn
+python-multipart
